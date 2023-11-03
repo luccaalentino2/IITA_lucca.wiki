@@ -1,12 +1,12 @@
 ## Instalación del software
 Antes de poder comenzar a usar su OpenMV Cam, deberá descargar e instalar [OpenMV IDE](https://openmv.io/pages/download/) .
 
-1. Windows
+### 1. Windows
 OpenMV IDE viene dentro de un instalador que instalará automáticamente el IDE junto con los controladores para OpenMV Cam y MicroPython pyboard. Simplemente siga las indicaciones del instalador predeterminado.
 
    Para iniciar OpenMV IDE después, simplemente haga clic en su acceso directo en el menú Inicio.
 
-1. Mac
+### 1. Mac
 OpenMV IDE viene en un .dmgarchivo. Simplemente abra el .dmgarchivo y luego arrastre OpenMV IDE .appal acceso directo de la carpeta Aplicaciones para instalar OpenMV IDE.
 
 Además de instalar OpenMV IDE, también querrás instalar la compatibilidad con la actualización del firmware del dispositivo (DFU) para que puedas recuperar tu OpenMV Cam si encuentras un problema con nuestro cargador de arranque.
@@ -20,14 +20,14 @@ Para MacPorts necesitarás ejecutar los siguientes comandos:
 
 Para HomeBrew necesitarás ejecutar los siguientes comandos:
 
-sudo brew install libusb python
-sudo pip install pyusb
+`sudo brew install libusb python`
+`sudo pip install pyusb`
 En general, debes instalar libusb, pythony pyusb.
 
 Para iniciar OpenMV IDE simplemente haga clic en su .apparchivo en su carpeta de Aplicaciones.
 
-2.3. Escritorio Linux[¶](https://docs.openmv.io/openmvcam/tutorial/software_setup.html#linux-desktop)
-OpenMV IDE viene dentro de un .runarchivo de instalación. Solo haz:
+### 1. Escritorio Linux[¶](https://docs.openmv.io/openmvcam/tutorial/software_setup.html#linux-desktop)
+OpenMV IDE viene dentro de un ## `.run`archivo de instalación. Solo haz:
 
 chmod +x openmv-ide-linux-*.run
 ./openmv-ide-linux-*.run
