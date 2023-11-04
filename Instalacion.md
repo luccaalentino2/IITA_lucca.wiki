@@ -21,13 +21,15 @@ Para MacPorts necesitarás ejecutar los siguientes comandos:
 Para HomeBrew necesitarás ejecutar los siguientes comandos:
 
 `sudo brew install libusb python`
+
 `sudo pip install pyusb`
-En general, debes instalar libusb, pythony pyusb.
 
-Para iniciar OpenMV IDE simplemente haga clic en su .apparchivo en su carpeta de Aplicaciones.
+En general, debes instalar `libusb` `pythony` `pyusb`.
 
-### 1. Escritorio Linux[¶](https://docs.openmv.io/openmvcam/tutorial/software_setup.html#linux-desktop)
-OpenMV IDE viene dentro de un ## `.run`archivo de instalación. Solo haz:
+Para iniciar OpenMV IDE simplemente haga clic en su `.app` archivo en su carpeta de Aplicaciones.
+
+### 1. Escritorio Linux
+OpenMV IDE viene dentro de un `.run` archivo de instalación. Solo haz:
 
 chmod +x openmv-ide-linux-*.run
 ./openmv-ide-linux-*.run
