@@ -60,4 +60,4 @@ En general, necesitarás ejecutar OpenMV IDE usando el openmvide.shscript si has
 
 ### Instalacion de firmware 
 
-Después de conectar tu OpenMV Cam, verifica si el firmware está actualizado haciendo clic en la etiqueta en la esquina inferior derecha del OpenMV IDE. Si no está actualizado, el IDE lo actualizará automáticamente. Si hay problemas, intenta actualizar usando DFU. Después de la actualización, ejecuta el script hello_world.pyscript haciendo clic en el botón verde de ejecución en OpenMV IDE. Este script convierte tu OpenMV Cam en una cámara web que muestra en tiempo real lo que ve.
+Después de conectar tu OpenMV Cam, verifica si el firmware está actualizado haciendo clic en la etiqueta en la esquina inferior derecha del OpenMV IDE. Si no está actualizado, el IDE lo actualizará automáticamente. Si hay problemas, intenta actualizar usando DFU. Después de la actualización, ejecuta el script `hello_world.py` script haciendo clic en el botón verde de ejecución en OpenMV IDE. Este script convierte tu OpenMV Cam en una cámara web que muestra en tiempo real lo que ve.
