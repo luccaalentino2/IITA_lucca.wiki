@@ -7,7 +7,7 @@ OpenMV IDE viene dentro de un instalador que instalará automáticamente el IDE 
    Para iniciar OpenMV IDE después, simplemente haga clic en su acceso directo en el menú Inicio.
 
 ### 1. Mac
-OpenMV IDE viene en un .dmgarchivo. Simplemente abra el .dmgarchivo y luego arrastre OpenMV IDE .appal acceso directo de la carpeta Aplicaciones para instalar OpenMV IDE
+OpenMV IDE viene en un .dmgarchivo. Simplemente abra el .dmgarchivo y luego arrastre OpenMV IDE .appal acceso directo de la carpeta Aplicaciones para instalar OpenMV IDE.
 
 Además de instalar OpenMV IDE, también querrás instalar la compatibilidad con la actualización del firmware del dispositivo (DFU) para que puedas recuperar tu OpenMV Cam si encuentras un problema con nuestro cargador de arranque.
 
