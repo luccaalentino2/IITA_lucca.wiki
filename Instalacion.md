@@ -31,29 +31,29 @@ Para iniciar OpenMV IDE simplemente haga clic en su `.app` archivo en su carpeta
 ### 1. Escritorio Linux
 OpenMV IDE viene dentro de un `.run` archivo de instalación. Solo haz:
 
-chmod +x openmv-ide-linux-*.run
-./openmv-ide-linux-*.run
-Y luego siga las indicaciones del instalador para instalar OpenMV IDE en Linux. Luego, consulte el README.txtarchivo y el setup.sharchivo en el directorio de salida del instalador para instalar la compatibilidad con la actualización del firmware del dispositivo (DFU) para que pueda recuperar su OpenMV Cam si encuentra un problema con nuestro cargador de arranque.
+`chmod +x openmv-ide-linux-*.run`
+`./openmv-ide-linux-*.run`
+Y luego siga las indicaciones del instalador para instalar OpenMV IDE en Linux. Luego, consulte el `README.txt` archivo y el `setup.sh` archivo en el directorio de salida del instalador para instalar la compatibilidad con la actualización del firmware del dispositivo (DFU) para que pueda recuperar su OpenMV Cam si encuentra un problema con nuestro cargador de arranque.
 
-Finalmente, para iniciar OpenMV IDE simplemente haga clic en el bin/openmvidearchivo. Si OpenMV IDE no se inicia, es posible que primero deba agregar permisos de ejecución. Hacer:
+Finalmente, para iniciar OpenMV IDE simplemente haga clic en el `bin/openmvide` archivo. Si OpenMV IDE no se inicia, es posible que primero deba agregar permisos de ejecución. Hacer:
 
-chmod +x openmvide
-./openmvide
+`chmod +x openmvide`
+`./openmvide`
+Si esto no funciona, utilice el `openmvide.sh` script en su lugar. Hacer:
+
+`chmod +x openmvide.sh`
+`./openmvide.sh`
+En general, necesitarás ejecutar OpenMV IDE usando el `openmvide.sh` script si has instalado Qt en Linux. El `openmvide.sh` script soluciona problemas de ruta del vinculador antes de iniciar OpenMV IDE para garantizar que se ejecute en cualquier sistema.
+
+2.4. Linux-RaspberryPi
+OpenMV IDE viene dentro de un `.tar.gz` archivo de instalación. Simplemente extrae el contenido donde quieras `(me gusta ~/openmvide)`. Luego, consulte el `README.txt` archivo y el `setup.sh` archivo en el directorio de salida para instalar la compatibilidad con la actualización del firmware del dispositivo (DFU) para que pueda recuperar su OpenMV Cam si encuentra un problema con nuestro cargador de arranque.
+
+Finalmente, para iniciar OpenMV IDE simplemente haga clic en el bi`n/openmvi` dearchivo. Si OpenMV IDE no se inicia, es posible que primero deba agregar permisos de ejecución. Hacer:
+
+`chmod +x openmvide`
+`./openmvide`
 Si esto no funciona, utilice el openmvide.shscript en su lugar. Hacer:
 
-chmod +x openmvide.sh
-./openmvide.sh
-En general, necesitarás ejecutar OpenMV IDE usando el openmvide.shscript si has instalado Qt en Linux. El openmvide.shscript soluciona problemas de ruta del vinculador antes de iniciar OpenMV IDE para garantizar que se ejecute en cualquier sistema.
-
-2.4. Linux-RaspberryPi[¶](https://docs.openmv.io/openmvcam/tutorial/software_setup.html#linux-raspberrypi)
-OpenMV IDE viene dentro de un .tar.gzarchivo de instalación. Simplemente extrae el contenido donde quieras (me gusta ~/openmvide). Luego, consulte el README.txtarchivo y el setup.sharchivo en el directorio de salida para instalar la compatibilidad con la actualización del firmware del dispositivo (DFU) para que pueda recuperar su OpenMV Cam si encuentra un problema con nuestro cargador de arranque.
-
-Finalmente, para iniciar OpenMV IDE simplemente haga clic en el bin/openmvidearchivo. Si OpenMV IDE no se inicia, es posible que primero deba agregar permisos de ejecución. Hacer:
-
-chmod +x openmvide
-./openmvide
-Si esto no funciona, utilice el openmvide.shscript en su lugar. Hacer:
-
-chmod +x openmvide.sh
-./openmvide.sh
-En general, necesitarás ejecutar OpenMV IDE usando el openmvide.shscript si has instalado Qt en Linux. El openmvide.shscript soluciona problemas de ruta del vinculador antes de iniciar OpenMV IDE para garantizar que se ejecute en cualquier sistema.
+`chmod +x openmvide.sh`
+`./openmvide.sh`
+En general, necesitarás ejecutar OpenMV IDE usando el openmvide.shscript si has instalado Qt en Linux. El `openmvide.sh` script soluciona problemas de ruta del vinculador antes de iniciar OpenMV IDE para garantizar que se ejecute en cualquier sistema.
