@@ -57,3 +57,5 @@ Si esto no funciona, utilice el openmvide.shscript en su lugar. Hacer:
 `chmod +x openmvide.sh`
 `./openmvide.sh`
 En general, necesitarás ejecutar OpenMV IDE usando el openmvide.shscript si has instalado Qt en Linux. El `openmvide.sh` script soluciona problemas de ruta del vinculador antes de iniciar OpenMV IDE para garantizar que se ejecute en cualquier sistema.
+
+### Instalacion de firmware
