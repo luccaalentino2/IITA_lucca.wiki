@@ -7,7 +7,7 @@ OpenMV Cam es un sistema diseñado para aplicaciones de visión por computadora 
 
 * Reconocimiento de colores: OpenMV Cam puede identificar y seguir objetos de un color específico en una imagen o video en tiempo real. Esto es útil para aplicaciones como seguimiento de líneas, seguimiento de bolas en deportes, entre otros.
 
-* Detección de rostros: Puedes usar OpenMV Cam para detectar y reconocer rostros humanos en una imagen. Esto es útil para aplicaciones como sistemas de seguridad o interacción humano-máquina.
++ Detección de rostros: Puedes usar OpenMV Cam para detectar y reconocer rostros humanos en una imagen. Esto es útil para aplicaciones como sistemas de seguridad o interacción humano-máquina.
 
 * Detección de QR y códigos de barras: OpenMV Cam es capaz de leer códigos QR y códigos de barras, lo que es útil en aplicaciones de escaneo y automatización.
 
