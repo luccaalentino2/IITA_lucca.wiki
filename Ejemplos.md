@@ -1,7 +1,6 @@
 # General board control
 
 See `pyb.`
-```
 import pyb
 
 pyb.repl_uart(pyb.UART(3, 9600, timeout_char=1000))  # Duplicar REPL en UART(3)
@@ -102,9 +101,9 @@ tim.counter()  # Obtener el valor del contador
 tim.freq(0.5)  # 0.5 Hz
 tim.callback(lambda t: pyb.LED(1).toggle())
 
-# Para OpenMV Cam M4: TIM2, TIM3 y TIM4
-# Para OpenMV Cam F7: TIM2, TIM3, TIM4 y TIM7 a través de TIM14
-# Para OpenMV Cam H7: TIM2, TIM3, TIM4, TIM7, TIM8 y TIM12 a través de TIM17
+Para OpenMV Cam M4: TIM2, TIM3 y TIM4
+Para OpenMV Cam F7: TIM2, TIM3, TIM4 y TIM7 a través de TIM14
+Para OpenMV Cam H7: TIM2, TIM3, TIM4, TIM7, TIM8 y TIM12 a través de TIM17
 
 ### Distribución de pines para temporizadores:
 Timer 1 Canal 3 Negativo -> P0 (PB15)
@@ -126,9 +125,9 @@ tim = Timer(2, freq=1000)
 ch = tim.channel(3, Timer.PWM, pin=p)
 ch.pulse_width_percent(50)
 
-# Para OpenMV Cam M4: TIM2, TIM3 y TIM4
-# Para OpenMV Cam F7: TIM2, TIM3, TIM4 y TIM7 a través de TIM14
-# Para OpenMV Cam H7: TIM2, TIM3, TIM4, TIM7, TIM8 y TIM12 a través de TIM17
+Para OpenMV Cam M4: TIM2, TIM3 y TIM4
+Para OpenMV Cam F7: TIM2, TIM3, TIM4 y TIM7 a través de TIM14
+Para OpenMV Cam H7: TIM2, TIM3, TIM4, TIM7, TIM8 y TIM12 a través de TIM17
 
 ### Distribución de pines para temporizadores:
 Timer 1 Canal 3 Negativo -> P0 (PB15)
